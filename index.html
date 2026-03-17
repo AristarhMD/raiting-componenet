@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+    <title>Interactive rating component</title>
+  </head>
+  <body>
+    <main class="container">
+      <div class="first-page">
+        <div class="star-container">
+          <img
+            src="images/icon-star.svg"
+            alt="icon of the star"
+            class="top-star"
+          />
+        </div>
+        <section class="text-container">
+          <h1>How did we do?</h1>
+          <p>
+            Please let us know how we did with your support request. All
+            feedback is appreciated to help us improve our offering!
+          </p>
+
+          <form class="score-container">
+            <div class="inputs">
+              <input type="radio" name="score" id="score-one" value="1" />
+              <label for="score-one">1</label>
+
+              <input type="radio" name="score" id="score-two" value="2" />
+              <label for="score-two">2</label>
+
+              <input type="radio" name="score" id="score-three" value="3" />
+              <label for="score-three">3</label>
+
+              <input type="radio" name="score" id="score-four" value="4" />
+              <label for="score-four">4</label>
+
+              <input type="radio" name="score" id="score-five" value="5" />
+              <label for="score-five">5</label>
+            </div>
+            <button type="submit" class="submit">SUBMIT</button>
+          </form>
+        </section>
+      </div>
+      <section class="thanks hidde">
+        <img
+          src="images/illustration-thank-you.svg"
+          alt="Photo credit card that goes throw phone and exit as coin"
+          class="thanks-logo"
+        />
+
+        <p class="thanks-score"></p>
+        <div class="thanks-text">
+          <h1>Thank you!</h1>
+          <p>
+            We appreciate you taking the time to give a rating. If you ever need
+            more support, don’t hesitate to get in touch!
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
