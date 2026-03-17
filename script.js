@@ -7,7 +7,7 @@ formEL.addEventListener("submit", (e) => {
   const value = document.querySelector('input[name="score"]:checked').value;
 
   e.preventDefault();
-  firstPage.classList.toggle("hidde");
+  firstPage.classList.toggle("hidden");
   thanksScoreP.textContent = `You selected ${value} out of 5`;
-  thanksPage.classList.toggle("hidde");
+  thanksPage.classList.toggle("hidden");
 });

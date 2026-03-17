@@ -41,7 +41,13 @@
               <input type="radio" name="score" id="score-three" value="3" />
               <label for="score-three">3</label>
 
-              <input type="radio" name="score" id="score-four" value="4" />
+              <input
+                type="radio"
+                name="score"
+                id="score-four"
+                value="4"
+                required
+              />
               <label for="score-four">4</label>
 
               <input type="radio" name="score" id="score-five" value="5" />
@@ -51,14 +57,14 @@
           </form>
         </section>
       </div>
-      <section class="thanks hidde">
+      <section class="thanks hidden">
         <img
           src="images/illustration-thank-you.svg"
           alt="Photo credit card that goes throw phone and exit as coin"
           class="thanks-logo"
         />
 
-        <p class="thanks-score"></p>
+        <p class="thanks-score" aria-live="polite"></p>
         <div class="thanks-text">
           <h1>Thank you!</h1>
           <p>

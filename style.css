@@ -7,8 +7,6 @@
 }
 
 :root {
-  background: radial-gradient();
-
   /* color */
   --c-white: #fff;
   --c-black: #000;
@@ -203,7 +201,6 @@ body {
   border-radius: 22.5px;
   padding: var(--s-16) 0;
   background-color: var(--c-orange);
-  color: var(--c-black);
   cursor: pointer;
 }
 
@@ -212,12 +209,8 @@ body {
 }
 
 /* hide an show */
-.hidde {
+.hidden {
   display: none;
-}
-
-.show {
-  display: block;
 }
 
 @media screen and (min-width: 48rem) {
@@ -260,7 +253,7 @@ body {
   .inputs label {
     width: 3.1875rem;
     height: 3.1875rem;
-    font-size: var(--fs-24);
+    font-size: var(--fs-16);
     line-height: var(--s-24);
     letter-spacing: var(--ls-02);
   }
