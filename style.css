@@ -173,7 +173,8 @@ body {
   cursor: pointer;
 }
 
-.inputs label:active {
+.inputs label:active,
+.inputs label:hover {
   background-color: var(--c-white);
   color: var(--c-grey-90);
 }
@@ -204,7 +205,8 @@ body {
   cursor: pointer;
 }
 
-.submit:active {
+.submit:active,
+.submit:hover {
   background-color: var(--c-white);
 }
 
